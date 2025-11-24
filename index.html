@@ -1,11 +1,55 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Task App</title>
-    </head>
-    <body>
-        <div id="tasks">
-            
-        </div>
-    </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    #tasks {
+      margin-top: 15px;
+    }
+    .task {
+      padding: 5px;
+      border-bottom: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <h2>Task App</h2>
+  
+  <!-- Input and button to add tasks -->
+  <input id="taskInput" placeholder="Enter a task">
+  <button id="addTask">Add Task</button>
+  
+  <!-- Task list container -->
+  <div id="tasks"></div>
+  
+  <script>
+    const taskInput = document.getElementById("taskInput");
+    const addTaskBtn = document.getElementById("addTask");
+    const tasksDiv = document.getElementById("tasks");
+
+    addTaskBtn.addEventListener("click", function() {
+      const taskText = taskInput.value.trim();
+      if (taskText === "") {
+        alert("Please enter a task");
+        return;
+      }
+
+      // Create a new task element
+      const taskElement = document.createElement("div");
+      taskElement.className = "task";
+      taskElement.textContent = taskText;
+
+      // Append to tasks container
+      tasksDiv.appendChild(taskElement);
+
+      // Clear input
+      taskInput.value = "";
+    });
+  </script>
+</body>
 </html>
