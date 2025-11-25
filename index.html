@@ -1,37 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Task App</title>
-  <style>
-    .task {
-      padding: 5px;
-      border-bottom: 1px solid #ccc;
-    }
-  </style>
+  <title>Task App</title
 </head>
 <body>
-  <h2>Task App</h2>
-
-  <div id="tasks"></div>
-
-  <script>
-    // Pre-populate with three tasks
-    const tasksDiv = document.getElementById("tasks");
-    const initialTasks = ["Task 1", "Task 2", "Task 3"];
-
-    initialTasks.forEach(text => {
-      const taskElement = document.createElement("div");
-      taskElement.className = "task";
-      taskElement.textContent = text;
-      tasksDiv.appendChild(taskElement);
-    });
-  </script>
-</body>
-</html>
-
-      taskInput.value = "";
-    });
-  </script>
+  <div id="tasks">
+    <div id="task-description-1">Buy</div>
+    <div id="task-description-2">Sell</div>
+    <div id="task-description-3">Repeat</div>
+  </div>
 </body>
 </html>
